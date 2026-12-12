@@ -1,0 +1,104 @@
+[
+  {
+    "id": "add_positive",
+    "decription": "Cộng hai số nguyên dương",
+    "input": {"type": "arithmetic", "operation": "add", "a": 2, "b": 3},
+    "expected": {"status": "success", "answer": 5}
+  },
+  {
+    "id": "add_negative",
+    "decription": "Cộng số âm với số dương",
+    "input": {"type": "arithmetic", "operation": "add", "a": -4, "b": 7},
+    "expected": {"status": "success", "answer": 3}
+  },
+  {
+    "id": "subtract",
+    "decription":"Phép trừ",
+    "input": {"type": "arithmetic", "operation": "subtract", "a": 3, "b": 8},
+    "expected": {"status": "success", "answer": -5}
+  },
+  {
+    "id": "multiply",
+    "decription":"Phép nhân",
+    "input": {"type": "arithmetic", "operation": "multiply", "a": -4, "b": 3},
+    "expected": {"status": "success", "answer": -12}
+  },
+  {
+    "id": "divide",
+    "decription": "Phép chia",
+    "input": {"type": "arithmetic", "operation": "divide", "a": 7, "b": 2},
+    "expected": {"status": "success", "answer": 3.5}
+  },
+  {
+    "id": "divide_by_zero",
+    "decription":"chia cho 0",
+    "input": {"type": "arithmetic", "operation": "divide", "a": 5, "b": 0},
+    "expected": {"status": "invalid_input", "answer": null}
+  },
+  {
+    "id": "missing_operand",
+    "decription": "thiếu số b",
+    "input": {"type": "arithmetic", "operation": "add", "a": 2},
+    "expected": {"status": "invalid_input", "answer": null}
+  },
+  {
+    "id": "string_operand",
+    "decription" : "Nhập chuỗi thay vì số",
+    "input": {"type": "arithmetic", "operation": "add", "a": "2", "b": 3},
+    "expected": {"status": "invalid_input", "answer": null}
+  },
+  {
+    "id": "boolean_operand",
+    "decription": "Nhập True thay vì một số",
+    "input": {"type": "arithmetic", "operation": "add", "a": true, "b": 3},
+    "expected": {"status": "invalid_input", "answer": null}
+  },
+  {
+    "id": "unsupported_operation",
+    "decription": "Yêu cầu phép lũy thừa power, chưa hỗ trợ",
+    "input": {"type": "arithmetic", "operation": "power", "a": 2, "b": 3},
+    "expected": {"status": "invalid_input", "answer": null}
+  },
+  {
+    "id": "linear_unique",
+    "decription" :"Phương trình 2x - 6 = 0",
+    "input": {"type": "linear_equation", "a": 2, "b": -6},
+    "expected": {
+      "status": "success",
+      "answer": {"solution_type": "unique", "x": 3}
+    }
+  },
+  {
+    "id": "linear_fraction",
+    "decription" : "Phương trình 4x + 1 = 0",
+    "input": {"type": "linear_equation", "a": 4, "b": 1},
+    "expected": {
+      "status": "success",
+      "answer": {"solution_type": "unique", "x": -0.25}
+    }
+  },
+  {
+    "id": "linear_none",
+    "decription" : "Vô nghiệm",
+    "input": {"type": "linear_equation", "a": 0, "b": 5},
+    "expected": {
+      "status": "success",
+      "answer": {"solution_type": "none", "x": null}
+    }
+  },
+  {
+    "id": "linear_infinite",
+    "decription" : "Vô số nghiệm",
+    "input": {"type": "linear_equation", "a": 0, "b": 0},
+    "expected": {
+      "status": "success",
+      "answer": {"solution_type": "infinite", "x": null}
+    }
+  },
+  {
+    "id": "unsupported_type",
+    "decription" : "Báo dữ liệu lỗi",
+    "input": {"type": "geometry", "a": 2, "b": 3},
+    "expected": {"status": "invalid_input", "answer": null}
+  }
+]
