@@ -47,7 +47,8 @@ Ví dụ kết quả phép cộng:
 - verification.passed: true, false hoặc null nếu chưa kiểm chứng.
 - limitations: giới hạn của kết quả.
 - elapsed_time: thời gian xử lý, tính bằng giây.
-
+- errors: danh sách thống báo lỗi; rỗng khi thành công.
+- khi tính toán gặp lỗi số học, status là verification_failed, answer là null và verification.passed là false.
 Vô nghiệm và vô số nghiệm là kết quả toán học hợp lệ,
 không phải lỗi dữ liệu.
 
